@@ -202,7 +202,7 @@ ${intensity === 'low' ? `
             </button>
             <div>
               <h1 className="text-lg font-semibold text-white">吐槽王</h1>
-              <p className="text-xs text-zinc-500">专业毒舌，在线营业</p>
+              <p className="text-xs text-zinc-500">绝对毒舌，24h营业</p>
             </div>
           </div>
           <div className="flex items-center gap-2">
